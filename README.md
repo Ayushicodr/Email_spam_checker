@@ -1,2 +1,2 @@
 # Email_spam_checker
-This code identifies the spam and ham messages
+This code identifies your spam messages.
